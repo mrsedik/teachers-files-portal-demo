@@ -62,9 +62,10 @@ python3 -m http.server 8000
 
 ## Pricing
 
-**12,000 EGP** for one school: the upload form for the teachers, the print-room dashboard with the
+**6,000 EGP** for one school: the upload form for the teachers, the print-room dashboard with the
 daily copy totals, CSV export, the Google Drive/Sheets setup and a training session for the office.
 The clean source template is sold separately for $19 ($49 with setup help).
+
 
 ## Licence
 
